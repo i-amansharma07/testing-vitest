@@ -38,6 +38,8 @@ app.post("/sum", async (req, res) => {
     });
 
 
+    const x = 10;
+
     return res.status(200).json({
       answer: sum,
       id: dbReq.id,
