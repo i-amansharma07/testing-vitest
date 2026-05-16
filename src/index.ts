@@ -31,8 +31,8 @@ app.post("/sum", async (req, res) => {
 
     const dbReq = await prisma.sum.create({
       data: {
-        a: parseInput.data.a,
-        b: parseInput.data.b,
+        a: parseInput.data.b,
+        b: parseInput.data.a,
         result: sum,
       },
     });
