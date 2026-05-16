@@ -1,0 +1,4 @@
+import { PrismaClient } from "../generated/prisma/client";
+import { mockDeep } from "vitest-mock-extended";
+
+export const prisma = mockDeep<PrismaClient>();
